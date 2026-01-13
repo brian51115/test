@@ -1,0 +1,85 @@
+{
+  "Core levels": {
+    "Cu2p": {
+      "Fitting": {
+        "Peaks": {
+          "Cu2p3/2 peak 1": {
+            "Position": 934.67,
+            "Height": 5000,
+            "FWHM": 2.85,
+            "L/G": 30.0,
+            "Area": 5000,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)"
+          },
+          "Cu2p3/2 peak 2": {
+            "Position": 939.30,
+            "Height": 5000,
+            "FWHM": 2.80,
+            "L/G": 30.0,
+            "Area": 500.0,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+4.63",
+              "Height": "1:1e7",
+              "FWHM": "2.80",
+              "L/G": "A*1",
+              "Area": "A*0.1",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Cu2p3/2 peak 3": {
+            "Position": 942.20,
+            "Height": 5000,
+            "FWHM": 3.66,
+            "L/G": 30.0,
+            "Area": 2333.33,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+7.53",
+              "Height": "1:1e7",
+              "FWHM": "3.66",
+              "L/G": "A*1",
+              "Area": "A*0.467",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Cu2p3/2 peak 4": {
+            "Position": 944.12,
+            "Height": 5000,
+            "FWHM": 1.76,
+            "L/G": 30.0,
+            "Area": 583.33,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+9.45",
+              "Height": "1:1e7",
+              "FWHM": "1.76",
+              "L/G": "A*1",
+              "Area": "A*0.117",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          }
+        },
+        "Model": "GL (Area)"
+      }
+    }
+  }
+}

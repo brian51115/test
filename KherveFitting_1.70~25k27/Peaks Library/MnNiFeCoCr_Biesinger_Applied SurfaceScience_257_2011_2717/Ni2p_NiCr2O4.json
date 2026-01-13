@@ -1,0 +1,141 @@
+{
+  "Core levels": {
+    "Ni2p": {
+      "Fitting": {
+        "Peaks": {
+          "Ni2p3/2 peak 1": {
+            "Position": 853.7576007085408,
+            "Height": 1406.9169440859423,
+            "FWHM": 1.3,
+            "L/G": 16.1,
+            "Area": 1946.91,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "839.20:889.20",
+              "Height": "1:1e7",
+              "FWHM": "Fixed",
+              "L/G": "5:80",
+              "Area": "1:1e7",
+              "Sigma": "0.3:3",
+              "Gamma": "0.3:3",
+              "Skew": "0.01:2"
+            }
+          },
+          "Ni2p3/2 peak 2": {
+            "Position": 855.7576007085408,
+            "Height": 2733.234953432664,
+            "FWHM": 1.96,
+            "L/G": 9.76,
+            "Area": 5702.49939,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+2.0",
+              "Height": "1:1e7",
+              "FWHM": "A+0.66#0.1",
+              "L/G": "A*1",
+              "Area": "A*2.929",
+              "Sigma": "0.3:3",
+              "Gamma": "0.3:3",
+              "Skew": "A*1"
+            }
+          },
+          "Ni2p3/2 peak 3": {
+            "Position": 856.4576007085409,
+            "Height": 1694.1050939873764,
+            "FWHM": 3.81,
+            "L/G": 9.76,
+            "Area": 6870.64539,
+            "Sigma": 1.62,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+2.7",
+              "Height": "1:1e7",
+              "FWHM": "A+2.51#0.1",
+              "L/G": "A*1",
+              "Area": "A*3.529",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            },
+            "fwhm_g": 0.0
+          },
+          "Ni2p3/2 peak 4": {
+            "Position": 860.9576007085409,
+            "Height": 420.7978635089948,
+            "FWHM": 1.43,
+            "L/G": 9.76,
+            "Area": 640.53339,
+            "Sigma": 29.11,
+            "Gamma": 1.76,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+7.2",
+              "Height": "1:1e7",
+              "FWHM": "A+0.13#0.1",
+              "L/G": "A*1",
+              "Area": "A*0.329",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            },
+            "fwhm_g": 0.0
+          },
+          "Ni2p3/2 peak 5": {
+            "Position": 861.2576007085408,
+            "Height": 2334.566906091949,
+            "FWHM": 4.41,
+            "L/G": 9.76,
+            "Area": 10959.15639,
+            "Sigma": 68.55,
+            "Gamma": 3.52,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+7.5",
+              "Height": "1:1e7",
+              "FWHM": "A+3.11#0.1",
+              "L/G": "A*1",
+              "Area": "A*5.629",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            },
+            "fwhm_g": 0.0
+          },
+          "Ni2p3/2 peak 6": {
+            "Position": 865.9576007085409,
+            "Height": 714.3761676726024,
+            "FWHM": 2.23,
+            "L/G": 9.76,
+            "Area": 1695.75861,
+            "Sigma": 161.44,
+            "Gamma": 7.04,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+12.2",
+              "Height": "1:1e7",
+              "FWHM": "A+0.93#0.1",
+              "L/G": "A*1",
+              "Area": "A*0.871",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            },
+            "fwhm_g": 0.0
+          }
+        },
+        "Model": "GL (Area)"
+      }
+    }
+  }
+}

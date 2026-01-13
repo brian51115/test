@@ -1,0 +1,106 @@
+{
+  "Core levels": {
+    "Cu2p": {
+      "Fitting": {
+        "Peaks": {
+          "Cu2p3/2 peak 1": {
+            "Position": 933.11,
+            "Height": 5000,
+            "FWHM": 2.07,
+            "L/G": 30.0,
+            "Area": 5000,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)"
+          },
+          "Cu2p3/2 peak 2": {
+            "Position": 934.48,
+            "Height": 5000,
+            "FWHM": 3.05,
+            "L/G": 30.0,
+            "Area": 5322.58,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+1.37",
+              "Height": "1:1e7",
+              "FWHM": "3.05",
+              "L/G": "A*1",
+              "Area": "A*1.065",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Cu2p3/2 peak 3": {
+            "Position": 940.52,
+            "Height": 5000,
+            "FWHM": 1.03,
+            "L/G": 30.0,
+            "Area": 483.87,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+7.41",
+              "Height": "1:1e7",
+              "FWHM": "1.03",
+              "L/G": "A*1",
+              "Area": "A*0.097",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Cu2p3/2 peak 4": {
+            "Position": 941.66,
+            "Height": 5000,
+            "FWHM": 3.55,
+            "L/G": 30.0,
+            "Area": 4516.13,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+8.55",
+              "Height": "1:1e7",
+              "FWHM": "3.55",
+              "L/G": "A*1",
+              "Area": "A*0.903",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Cu2p3/2 peak 5": {
+            "Position": 943.71,
+            "Height": 5000,
+            "FWHM": 1.17,
+            "L/G": 30.0,
+            "Area": 967.74,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+10.6",
+              "Height": "1:1e7",
+              "FWHM": "1.17",
+              "L/G": "A*1",
+              "Area": "A*0.194",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          }
+        },
+        "Model": "GL (Area)"
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "Core levels": {
+    "C1s": {
+      "Fitting": {
+        "Peaks": {
+          "C1s C-C": {
+            "Position": 284.8,
+            "Height": 1654.0,
+            "FWHM": 1.13,
+            "L/G": 14.97,
+            "Area": 2129.0,
+            "Sigma": 1.03,
+            "Gamma": 0.18,
+            "Skew": 0.64,
+            "Fitting Model": "Voigt (Area, L/G, \u03c3)",
+            "Constraints": {
+              "Position": "276.58,301.58",
+              "Height": "1:1e7",
+              "FWHM": "0.3:3.5",
+              "L/G": "15:25",
+              "Area": "1:1e7",
+              "Sigma": "0.8:3",
+              "Gamma": "0.01:3",
+              "Skew": "0.01:2"
+            }
+          },
+          "C1s C-O": {
+            "Position": 286.09,
+            "Height": 186.0,
+            "FWHM": 1.13,
+            "L/G": 14.97,
+            "Area": 239.0,
+            "Sigma": 1.03,
+            "Gamma": 0.18,
+            "Skew": 0.64,
+            "Fitting Model": "Voigt (Area, L/G, \u03c3)",
+            "Constraints": {
+              "Position": "A+1.2#0.2",
+              "Height": "1:1e7",
+              "FWHM": "0.3:3.5",
+              "L/G": "A*1",
+              "Area": "1:1e7",
+              "Sigma": "A*1",
+              "Gamma": "0.01:3",
+              "Skew": "0.01:2"
+            }
+          },
+          "C1s C=O": {
+            "Position": 287.95,
+            "Height": 84.0,
+            "FWHM": 1.13,
+            "L/G": 14.97,
+            "Area": 108.0,
+            "Sigma": 1.03,
+            "Gamma": 0.18,
+            "Skew": 0.64,
+            "Fitting Model": "Voigt (Area, L/G, \u03c3)",
+            "Constraints": {
+              "Position": "A+3.3#0.3",
+              "Height": "1:1e7",
+              "FWHM": "0.3:3.5",
+              "L/G": "A*1",
+              "Area": "1:1e7",
+              "Sigma": "A*1",
+              "Gamma": "0.01:3",
+              "Skew": "0.01:2"
+            }
+          },
+          "C1s O-C=O": {
+            "Position": 288.74,
+            "Height": 76.0,
+            "FWHM": 1.13,
+            "L/G": 14.97,
+            "Area": 98.0,
+            "Sigma": 1.03,
+            "Gamma": 0.18,
+            "Skew": 0.64,
+            "Fitting Model": "Voigt (Area, L/G, \u03c3)",
+            "Constraints": {
+              "Position": "A+4.2#0.4",
+              "Height": "1:1e7",
+              "FWHM": "0.3:3.5",
+              "L/G": "A*1",
+              "Area": "1:1e7",
+              "Sigma": "A*1",
+              "Gamma": "0.01:3",
+              "Skew": "0.01:2"
+            }
+          }
+        },
+        "Model": "Voigt (Area, L/G, \u03c3)"
+      }
+    }
+  }
+}

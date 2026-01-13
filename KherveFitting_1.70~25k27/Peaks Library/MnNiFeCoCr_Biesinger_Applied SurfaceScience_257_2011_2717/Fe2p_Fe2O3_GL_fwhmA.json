@@ -1,0 +1,137 @@
+{
+  "Core levels": {
+    "Fe2p4": {
+      "Fitting": {
+        "Peaks": {
+          "Fe2p3/2 Fe2O3 peak 1": {
+            "Position": 709.2,
+            "Height": 2068.65,
+            "FWHM": 1.1,
+            "L/G": 30.0,
+            "Area": 2422.21,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "700.08:740.08",
+              "Height": "1:1e7",
+              "FWHM": "0.3:3.6",
+              "L/G": "5:80",
+              "Area": "1:1e7",
+              "Sigma": "0.3:3",
+              "Gamma": "0.3:3",
+              "Skew": "0.01:2"
+            }
+          },
+          "Fe2p3/2 Fe2O3 peak 2": {
+            "Position": 710.2,
+            "Height": 1612.11,
+            "FWHM": 1.3,
+            "L/G": 30.0,
+            "Area": 2230.86,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+1.00#0.1",
+              "Height": "1:1e7",
+              "FWHM": "A+0.20#0.1",
+              "L/G": "A*1",
+              "Area": "A*0.921",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Fe2p3/2 Fe2O3 peak 3": {
+            "Position": 711.0,
+            "Height": 1234.03,
+            "FWHM": 1.3,
+            "L/G": 30.0,
+            "Area": 1707.66,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+1.80#0.1",
+              "Height": "1:1e7",
+              "FWHM": "A+0.20#0.1",
+              "L/G": "A*1",
+              "Area": "A*0.705",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Fe2p3/2 Fe2O3 peak 4": {
+            "Position": 712.1,
+            "Height": 612.76,
+            "FWHM": 1.4,
+            "L/G": 30.0,
+            "Area": 913.17,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+2.90#0.1",
+              "Height": "1:1e7",
+              "FWHM": "A+0.30#0.1",
+              "L/G": "A*1",
+              "Area": "A*0.377",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Fe2p3/2 Fe2O3 peak 5": {
+            "Position": 713.1,
+            "Height": 424.38,
+            "FWHM": 2.0,
+            "L/G": 30.0,
+            "Area": 903.48,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+3.90#0.1",
+              "Height": "1:1e7",
+              "FWHM": "A+0.90#0.1",
+              "L/G": "A*1",
+              "Area": "A*0.373",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Fe2p3/2 Fe2O3 peak 6": {
+            "Position": 718.7,
+            "Height": 303.69,
+            "FWHM": 2.6,
+            "L/G": 30.0,
+            "Area": 840.51,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+9.50#0.1",
+              "Height": "1:1e7",
+              "FWHM": "A+1.50#0.1",
+              "L/G": "A*1",
+              "Area": "A*0.347",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          }
+        },
+        "Model": "GL (Area)"
+      }
+    }
+  }
+}

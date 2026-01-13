@@ -1,0 +1,137 @@
+{
+  "Core levels": {
+    "Mn2p": {
+      "Fitting": {
+        "Peaks": {
+          "Mn2p3/2 MnO peak 1": {
+            "Position": 641.36,
+            "Height": 126371.46,
+            "FWHM": 1.23,
+            "L/G": 30.0,
+            "Area": 165457.45,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "640.03:641.03",
+              "Height": "1:1e7",
+              "FWHM": "0.7:1.5",
+              "L/G": "Fixed",
+              "Area": "1:1e7",
+              "Sigma": "0.3:3",
+              "Gamma": "0.3:3",
+              "Skew": "0.01:2"
+            }
+          },
+          "Mn2p3/2 MnO peak 2": {
+            "Position": 642.33,
+            "Height": 146338.15,
+            "FWHM": 1.23,
+            "L/G": 30.0,
+            "Area": 191599.73,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+0.97#0.1",
+              "Height": "1:1e7",
+              "FWHM": "A*1",
+              "L/G": "A*1",
+              "Area": "A*1.158",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Mn2p3/2 MnO peak 3": {
+            "Position": 643.26,
+            "Height": 116388.12,
+            "FWHM": 1.23,
+            "L/G": 30.0,
+            "Area": 152386.31,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+1.90#0.1",
+              "Height": "1:1e7",
+              "FWHM": "A*1",
+              "L/G": "A*1",
+              "Area": "A*0.921",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Mn2p3/2 MnO peak 4": {
+            "Position": 644.21,
+            "Height": 65839.53,
+            "FWHM": 1.23,
+            "L/G": 30.0,
+            "Area": 86203.33,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+2.85#0.1",
+              "Height": "1:1e7",
+              "FWHM": "A*1",
+              "L/G": "A*1",
+              "Area": "A*0.521",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Mn2p3/2 MnO peak 5": {
+            "Position": 645.35,
+            "Height": 24768.81,
+            "FWHM": 1.23,
+            "L/G": 30.0,
+            "Area": 32429.66,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+3.99#0.1",
+              "Height": "1:1e7",
+              "FWHM": "A*1",
+              "L/G": "A*1",
+              "Area": "A*0.196",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Mn2p3/2 MnO peak 6": {
+            "Position": 647.1,
+            "Height": 16831.6,
+            "FWHM": 3.5,
+            "L/G": 30.0,
+            "Area": 62708.37,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+5.74#0.1",
+              "Height": "1:1e7",
+              "FWHM": "A+2.27",
+              "L/G": "A*1",
+              "Area": "A*0.379",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          }
+        },
+        "Model": "GL (Area)"
+      }
+    }
+  }
+}

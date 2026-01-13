@@ -1,0 +1,33 @@
+{
+  "Core levels": {
+    "Fe2p": {
+      "Fitting": {
+        "Peaks": {
+          "Fe2p3/2 peak 1": {
+            "Position": 706.6,
+            "Height": 5000,
+            "FWHM": 0.88,
+            "L/G": 30.0,
+            "Area": 5000,
+            "Sigma": 1.2,
+            "Gamma": 4.8,
+            "Skew": 0.0,
+            "Fitting Model": "LA (Area, \u03c3, \u03b3)",
+            "Asymmetric": "LA(1.2,4.8,3)",
+              "Constraints": {
+              "Position": "706.5:706.7",
+              "Height": "1:1e7",
+              "FWHM": "0.8:0.95",
+              "L/G": "20:80",
+              "Area": "1:1e7",
+              "Sigma": "Fixed",
+              "Gamma": "2:4",
+              "Skew": "0.01:2"
+            }
+          }
+        },
+        "Model": "GL (Area)"
+      }
+    }
+  }
+}

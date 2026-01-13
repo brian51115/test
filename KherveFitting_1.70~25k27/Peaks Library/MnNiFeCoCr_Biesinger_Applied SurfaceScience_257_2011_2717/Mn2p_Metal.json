@@ -1,0 +1,53 @@
+{
+  "Core levels": {
+    "Mn2p": {
+      "Fitting": {
+        "Peaks": {
+          "Mn2p3/2 peak 1": {
+            "Position": 638.6,
+            "Height": 213283.04,
+            "FWHM": 0.79,
+            "L/G": 25.58,
+            "Area": 226221.89,
+            "Sigma": 1.1,
+            "Gamma": 3.2,
+            "Skew": 0.64,
+            "Fitting Model": "LA (Area, \u03c3, \u03b3)",
+            "Constraints": {
+              "Position": "638.5:638.7",
+              "Height": "1:1e7",
+              "FWHM": "0.7:0.9",
+              "L/G": "Fixed",
+              "Area": "1:1e7",
+              "Sigma": "Fixed",
+              "Gamma": "2:4",
+              "Skew": "0.01:2"
+            }
+          },
+          "Mn2p3/2 peak 2": {
+            "Position": 639.6,
+            "Height": 32747.52,
+            "FWHM": 0.79,
+            "L/G": 25.58,
+            "Area": 33933.28,
+            "Sigma": 1.1,
+            "Gamma": 3.2,
+            "Skew": 0.64,
+            "Fitting Model": "LA (Area, \u03c3, \u03b3)",
+            "Constraints": {
+              "Position": "A+1.00",
+              "Height": "1:1e7",
+              "FWHM": "A*1",
+              "L/G": "Fixed",
+              "Area": "A*0.15",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "0.01:2"
+            }
+          }
+        },
+        "Model": "GL (Area)"
+      }
+    }
+  }
+}

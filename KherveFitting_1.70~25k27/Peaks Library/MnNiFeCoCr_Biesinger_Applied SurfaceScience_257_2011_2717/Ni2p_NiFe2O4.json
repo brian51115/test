@@ -1,0 +1,116 @@
+{
+  "Core levels": {
+    "Ni2p": {
+      "Fitting": {
+        "Peaks": {
+          "Ni2p3/2 peak 1": {
+            "Position": 854.51,
+            "Height": 3653.41,
+            "FWHM": 1.36,
+            "L/G": 30.0,
+            "Area": 5288.95,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "839.20:889.20",
+              "Height": "1:1e7",
+              "FWHM": "1.16:1.56",
+              "L/G": "5:80",
+              "Area": "1:1e7",
+              "Sigma": "0.3:3",
+              "Gamma": "0.3:3",
+              "Skew": "0.01:2"
+            }
+          },
+          "Ni2p3/2 peak 2": {
+            "Position": 856.01,
+            "Height": 3681.46,
+            "FWHM": 2.98,
+            "L/G": 30.0,
+            "Area": 11678.0,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+1.5",
+              "Height": "1:1e7",
+              "FWHM": "A+1.62#0.1",
+              "L/G": "A*1",
+              "Area": "A*2.208",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Ni2p3/2 peak 3": {
+            "Position": 861.41,
+            "Height": 2456.71,
+            "FWHM": 4.5,
+            "L/G": 30.0,
+            "Area": 11767.91,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+6.9",
+              "Height": "1:1e7",
+              "FWHM": "A+3.14#0.1",
+              "L/G": "A*1",
+              "Area": "A*2.225",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Ni2p3/2 peak 4": {
+            "Position": 864.71,
+            "Height": 267.42,
+            "FWHM": 3.01,
+            "L/G": 30.0,
+            "Area": 856.81,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+10.2",
+              "Height": "1:1e7",
+              "FWHM": "A+1.65#0.1",
+              "L/G": "A*1",
+              "Area": "A*0.162",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          },
+          "Ni2p3/2 peak 5": {
+            "Position": 867.01,
+            "Height": 345.56,
+            "FWHM": 2.66,
+            "L/G": 30.0,
+            "Area": 978.46,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+12.5",
+              "Height": "1:1e7",
+              "FWHM": "A+1.30#0.1",
+              "L/G": "A*1",
+              "Area": "A*0.185",
+              "Sigma": "A*1",
+              "Gamma": "A*1",
+              "Skew": "A*1"
+            }
+          }
+        },
+        "Model": "GL (Area)"
+      }
+    }
+  }
+}

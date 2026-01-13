@@ -1,0 +1,33 @@
+{
+  "Core levels": {
+    "Ti2p": {
+      "Fitting": {
+        "Peaks": {
+          "Ti2p3/2 peak 1": {
+            "Position": 453.74,
+            "Height": 5000,
+            "FWHM": 0.69,
+            "L/G": 30.0,
+            "Area": 5000,
+            "Sigma": 1.1,
+            "Gamma": 5,
+            "Skew": 0.0,
+            "Fitting Model": "LA (Area, \u03c3, \u03b3)",
+            "Asymmetric": "LA(1.1,5,7)",
+              "Constraints": {
+                "Position": "574.1:574.3",
+                "Height": "1:1e7",
+                "FWHM": "0.6:0.75",
+                "L/G": "20:80",
+                "Area": "1:1e7",
+                "Sigma": "Fixed",
+                "Gamma": "2:6",
+                "Skew": "Fixed"
+              }
+          }
+        },
+        "Model": "LA (Area, \u03c3, \u03b3)"
+      }
+    }
+  }
+}

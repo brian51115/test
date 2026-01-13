@@ -1,0 +1,137 @@
+{
+  "Core levels": {
+    "C1s0": {
+      "Fitting": {
+        "Peaks": {
+          "C1s C=C": {
+            "Position": 284.5,
+            "Height": 89585.8,
+            "FWHM": 0.95,
+            "L/G": 44.0,
+            "Area": 99472.85,
+            "Sigma": 1.1,
+            "Gamma": 1.4,
+            "Skew": 0.64,
+            "Fitting Model": "LA (Area, \u03c3, \u03b3)",
+            "Constraints": {
+              "Position": "279.08,298.08",
+              "Height": "1:1e7",
+              "FWHM": "0.3:3.5",
+              "L/G": "Fixed",
+              "Area": "1:1e7",
+              "Sigma": "1.1:1.2",
+              "Gamma": "1.4:2.5",
+              "Skew": "0.01:2"
+            }
+          },
+          "C1s $\\pi$-$\\pi$*": {
+            "Position": 290.98,
+            "Height": 2883.79,
+            "FWHM": 2.97,
+            "L/G": 30.0,
+            "Area": 9117.0,
+            "Sigma": 2.17,
+            "Gamma": 2.76,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+6.41#0.4",
+              "Height": "1:1e7",
+              "FWHM": "2.72#0.3",
+              "L/G": "Fixed",
+              "Area": "A*0.072#0.01",
+              "Sigma": "0.01:1",
+              "Gamma": "0.01:3",
+              "Skew": "0.01:2"
+            }
+          },
+          "C1s C-C": {
+            "Position": 284.8,
+            "Height": 10003.52,
+            "FWHM": 1.9,
+            "L/G": 40.0,
+            "Area": 20232.0,
+            "Sigma": 5.11,
+            "Gamma": 5.52,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+0.5#0.2",
+              "Height": "1:1e7",
+              "FWHM": "1.3:1.9",
+              "L/G": "20.0:40.0",
+              "Area": "1:1e7",
+              "Sigma": "0.01:1",
+              "Gamma": "0.01:3",
+              "Skew": "0.01:2"
+            }
+          },
+          "C1s C-O": {
+            "Position": 286.3,
+            "Height": 1132.76,
+            "FWHM": 1.9,
+            "L/G": 40.0,
+            "Area": 2291.0,
+            "Sigma": 12.03,
+            "Gamma": 11.04,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "C+1.2#0.3",
+              "Height": "1:1e7",
+              "FWHM": "C*1",
+              "L/G": "C*1",
+              "Area": "1:1e7",
+              "Sigma": "0.01:1",
+              "Gamma": "0.01:3",
+              "Skew": "0.01:2"
+            }
+          },
+          "C1s C=O": {
+            "Position": 287.7,
+            "Height": 2906.82,
+            "FWHM": 1.9,
+            "L/G": 40.0,
+            "Area": 5879.0,
+            "Sigma": 28.33,
+            "Gamma": 22.08,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+3.5#0.3",
+              "Height": "1:1e7",
+              "FWHM": "C*1",
+              "L/G": "C*1",
+              "Area": "1:1e7",
+              "Sigma": "0.01:1",
+              "Gamma": "0.01:3",
+              "Skew": "0.01:2"
+            }
+          },
+          "C1s O-C=O": {
+            "Position": 289.5,
+            "Height": 1561.94,
+            "FWHM": 1.9,
+            "L/G": 40.0,
+            "Area": 3159.0,
+            "Sigma": 66.72,
+            "Gamma": 44.16,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+4.5#0.5",
+              "Height": "1:1e7",
+              "FWHM": "C*1",
+              "L/G": "C*1",
+              "Area": "1:1e7",
+              "Sigma": "0.01:1",
+              "Gamma": "0.01:3",
+              "Skew": "0.01:2"
+            }
+          }
+        },
+        "Model": "GL (Area)"
+      }
+    }
+  }
+}

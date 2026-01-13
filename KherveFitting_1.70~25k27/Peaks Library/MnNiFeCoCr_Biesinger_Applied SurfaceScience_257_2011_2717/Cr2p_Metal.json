@@ -1,0 +1,33 @@
+{
+  "Core levels": {
+    "Cr2p": {
+      "Fitting": {
+        "Peaks": {
+          "Cr2p3/2 Metal peak 1": {
+            "Position": 574.2,
+            "Height": 5000,
+            "FWHM": 0.90,
+            "L/G": 30.0,
+            "Area": 5000,
+            "Sigma": 1.3,
+            "Gamma": 4.0,
+            "Skew": 0.0,
+            "Fitting Model": "LA (Area, \u03c3, \u03b3)",
+            "Asymmetric": "LA(1.3,4,5)",
+              "Constraints": {
+                "Position": "574.1:574.3",
+                "Height": "1:1e7",
+                "FWHM": "0.8:0.95",
+                "L/G": "20:80",
+                "Area": "1:1e7",
+                "Sigma": "Fixed",
+                "Gamma": "2:4.5",
+                "Skew": "Fixed"
+              }
+          }
+        },
+        "Model": "GL (Area)"
+      }
+    }
+  }
+}

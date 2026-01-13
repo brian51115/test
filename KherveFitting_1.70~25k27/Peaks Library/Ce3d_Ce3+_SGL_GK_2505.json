@@ -1,0 +1,95 @@
+{
+  "Core levels": {
+    "Ce3d": {
+      "Fitting": {
+        "Peaks": {
+          "Ce3d5/2 V0": {
+            "Position": 881.81,
+            "Height": 689.19,
+            "FWHM": 3.23,
+            "L/G": 1.0,
+            "Area": 2379.35,
+            "Sigma": 3.23,
+            "Gamma": 3.23,
+            "Skew": 0.1,
+            "Fitting Model": "SGL (Area)",
+            "Constraints": {
+              "Position": "870.07,930.07",
+              "Height": "1:1e7",
+              "FWHM": "0.3:6",
+              "L/G": "1:80",
+              "Area": "1:1e7",
+              "Sigma": "0.3:3",
+              "Gamma": "0.3:3",
+              "Skew": "0.01:1"
+            }
+          },
+          "Ce3d3/2_U0": {
+            "Position": 900.15,
+            "Height": 418.8,
+            "FWHM": 3.54,
+            "L/G": 1.0,
+            "Area": 1586.56,
+            "Sigma": 3.54,
+            "Gamma": 3.54,
+            "Skew": 0.1,
+            "Fitting Model": "SGL (Area)",
+            "Constraints": {
+              "Position": "A+18.3#0.2",
+              "Height": "A*0.667#0.05",
+              "FWHM": "A+0.31#0.1",
+              "L/G": "A*1",
+              "Area": "A*0.667",
+              "Sigma": "0.3:3",
+              "Gamma": "0.3:3",
+              "Skew": "0.01:1"
+            }
+          },
+          "Ce3d5/2 V'": {
+            "Position": 885.63,
+            "Height": 900.81,
+            "FWHM": 3.63,
+            "L/G": 2.95,
+            "Area": 3526.42,
+            "Sigma": 3.63,
+            "Gamma": 3.63,
+            "Skew": 0.1,
+            "Fitting Model": "SGL (Area)",
+            "Constraints": {
+              "Position": "A+3.84#0.1",
+              "Height": "1:1e7",
+              "FWHM": "A+0.40#0.1",
+              "L/G": "1:80",
+              "Area": "A*1.48#0.01",
+              "Sigma": "0.3:3",
+              "Gamma": "0.3:3",
+              "Skew": "0.01:1"
+            }
+          },
+          "Ce3d3/2_U'": {
+            "Position": 904.12,
+            "Height": 568.8,
+            "FWHM": 3.83,
+            "L/G": 2.95,
+            "Area": 2351.49,
+            "Sigma": 3.83,
+            "Gamma": 3.83,
+            "Skew": 0.1,
+            "Fitting Model": "SGL (Area)",
+            "Constraints": {
+              "Position": "C+18.3#0.2",
+              "Height": "C*0.667#0.05",
+              "FWHM": "C*1#0.1",
+              "L/G": "C*1",
+              "Area": "C*0.667",
+              "Sigma": "0.3:3",
+              "Gamma": "0.3:3",
+              "Skew": "0.01:1"
+            }
+          }
+        },
+        "Model": "SGL (Area)"
+      }
+    }
+  }
+}

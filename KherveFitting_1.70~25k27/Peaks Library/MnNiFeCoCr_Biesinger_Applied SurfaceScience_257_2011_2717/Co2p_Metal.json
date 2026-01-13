@@ -1,0 +1,74 @@
+{
+  "Core levels": {
+    "Co2p": {
+      "Fitting": {
+        "Peaks": {
+          "Co2p3/2 Metal peak 1": {
+            "Position": 778.08,
+            "Height": 23705.08,
+            "FWHM": 0.75,
+            "L/G": 19.35,
+            "Area": 23276.18,
+            "Sigma": 1.2,
+            "Gamma": 5.0,
+            "Skew": 0.64,
+            "Fitting Model": "LA (Area, \u03c3, \u03b3)",
+            "Constraints": {
+              "Position": "771.08:812.48",
+              "Height": "1:1e7",
+              "FWHM": "0.65:0.85",
+              "L/G": "20:80",
+              "Area": "1:1e7",
+              "Sigma": "Fixed",
+              "Gamma": "2:6",
+              "Skew": "0.01:2"
+            }
+          },
+          "Co2p3/2 Metal peak 2": {
+            "Position": 781.08,
+            "Height": 991.28,
+            "FWHM": 3.0,
+            "L/G": 30.0,
+            "Area": 3165.56,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+3.00#0.1",
+              "Height": "1:1e7",
+              "FWHM": "A+2.25#0.1",
+              "L/G": "Fixed",
+              "Area": "A*0.136",
+              "Sigma": "0.3:3",
+              "Gamma": "0.3:3",
+              "Skew": "0.01:2"
+            }
+          },
+          "Co2p3/2 Metal peak 3": {
+            "Position": 783.08,
+            "Height": 721.59,
+            "FWHM": 3.0,
+            "L/G": 30.0,
+            "Area": 2304.34,
+            "Sigma": 0.0,
+            "Gamma": 0.0,
+            "Skew": 0.0,
+            "Fitting Model": "GL (Area)",
+            "Constraints": {
+              "Position": "A+5.00#0.1",
+              "Height": "1:1e7",
+              "FWHM": "A+2.25#0.1",
+              "L/G": "B*1",
+              "Area": "A*0.099",
+              "Sigma": "0.3:3",
+              "Gamma": "0.3:3",
+              "Skew": "0.01:2"
+            }
+          }
+        },
+        "Model": "GL (Area)"
+      }
+    }
+  }
+}
